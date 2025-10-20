@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayush</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background: radial-gradient(circle at center, #2d3436, #000);
+      overflow: hidden;
+    }
+
+    .fireworks {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #fff;
+    }
+
+    .content {
+      position: relative;
+      z-index: 10;
+    }
+
+    .content h2 {
+      font-size: 3rem;
+      margin: 0.5em 0;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .content span {
+      display: block;
+      font-size: 1.8rem;
+      font-family: 'Great Vibes', cursive;
+      color: #ffeaa7;
+      animation: pulse 2s infinite;
+    }
+
+    .name {
+      font-size: 4rem;
+      font-family: 'Great Vibes', cursive;
+      color: #ff7675;
+    }
+
+    canvas {
+      position: absolute !important;
+      z-index: 1 !important;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.1); opacity: 0.8; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <section class="fireworks" id="sec1">
+    <section class="content" id="sec2">
+      <h2>
+        Happy Diwali<br />
+        <span>Wishing you a festival of lights.</span>
+      </h2>
+    </section>
+
+    <section class="content" id="sec5">
+      <h2>
+        <span class="name">Ayush</span>
+      </h2>
+    </section>
+  </section>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+  <script src="jquery.fireworks.js"></script>
+  <script>
+    $('.fireworks').fireworks({
+      sound: true,
+      opacity: 0.9,
+      width: '100%',
+      height: '100%'
+    });
+  </script>
+</body>
+</html>
